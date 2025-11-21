@@ -9,5 +9,5 @@ dependencies:
   - xeus-javascript
   - xeus-r 
   - xeus-cpp
-  - xeus-octave]
+  - xeus-octave
   - xeus-sqlite
